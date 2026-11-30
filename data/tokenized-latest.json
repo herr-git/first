@@ -4,7 +4,7 @@
     "sample": false,
     "source": "CoinGecko free API.",
     "source_url": "https://www.coingecko.com/",
-    "last_updated": "2026-11-30T04:29:48Z",
+    "last_updated": "2026-11-30T16:06:12Z",
     "last_error": null,
     "rows": [
       {
@@ -12,35 +12,35 @@
         "price_usd": 1.0,
         "market_value_usd": 1547461043,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-11-30T04:28:53.000Z"
+        "price_time": "2026-11-30T16:05:54.000Z"
       },
       {
         "symbol": "USYC",
         "price_usd": 1.15,
-        "market_value_usd": 2168491457,
+        "market_value_usd": 2183603334,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-11-30T04:28:53.000Z"
+        "price_time": "2026-11-30T16:05:54.000Z"
       },
       {
         "symbol": "USDY",
         "price_usd": 1.15,
-        "market_value_usd": 2370427592,
-        "volume_24h_usd": 2549056,
-        "price_time": "2026-11-30T04:28:53.000Z"
+        "market_value_usd": 2370190209,
+        "volume_24h_usd": 3652286,
+        "price_time": "2026-11-30T16:05:54.000Z"
       },
       {
         "symbol": "OUSG",
         "price_usd": 117.42,
         "market_value_usd": 316069160,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-11-30T04:28:53.000Z"
+        "price_time": "2026-11-30T16:05:54.000Z"
       },
       {
         "symbol": "USTB",
         "price_usd": 11.29,
-        "market_value_usd": 683007222,
+        "market_value_usd": 681175156,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-11-30T04:28:53.000Z"
+        "price_time": "2026-11-30T16:05:54.000Z"
       }
     ]
   },
@@ -48,26 +48,26 @@
     "sample": false,
     "source": "Yahoo Finance (unofficial access through the yfinance library).",
     "source_url": "https://finance.yahoo.com/",
-    "last_updated": "2026-11-30T04:29:51Z",
+    "last_updated": "2026-11-30T16:06:14Z",
     "last_error": null,
     "rows": [
       {
         "ticker": "ABTC.SW",
         "currency": "CHF",
-        "price": 16.882,
-        "price_time": "2026-11-27T13:14:05Z",
-        "volume": 2374,
+        "price": 16.338,
+        "price_time": "2026-11-30T10:05:10Z",
+        "volume": 2159,
         "total_assets": 618385984,
         "yearly_fee_pct": null,
-        "bid": null,
-        "ask": null
+        "bid": 16.25,
+        "ask": 16.276
       },
       {
         "ticker": "BITC.SW",
         "currency": "CHF",
-        "price": 49.46,
-        "price_time": "2026-11-27T13:01:26Z",
-        "volume": 1020,
+        "price": 48.205,
+        "price_time": "2026-11-30T14:31:44Z",
+        "volume": 46,
         "total_assets": 1655880064,
         "yearly_fee_pct": 0.98,
         "bid": null,
@@ -76,42 +76,42 @@
       {
         "ticker": "BTCE.DE",
         "currency": "EUR",
-        "price": 48.464,
-        "price_time": "2026-11-27T16:36:03Z",
-        "volume": 10045,
+        "price": 47.424,
+        "price_time": "2026-11-30T15:43:05Z",
+        "volume": 14069,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": null,
-        "ask": null
+        "bid": 47.448,
+        "ask": 47.52
       },
       {
         "ticker": "VBTC.DE",
         "currency": "EUR",
-        "price": 29.01,
-        "price_time": "2026-11-27T16:35:50Z",
-        "volume": 105919,
+        "price": 28.406,
+        "price_time": "2026-11-30T15:49:58Z",
+        "volume": 54547,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": null,
-        "ask": null
+        "bid": 28.398,
+        "ask": 28.41
       },
       {
         "ticker": "ZETH.DE",
         "currency": "EUR",
-        "price": 14.111,
-        "price_time": "2026-11-27T16:36:12Z",
-        "volume": 8140,
+        "price": 13.66,
+        "price_time": "2026-11-30T15:31:12Z",
+        "volume": 16665,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": null,
-        "ask": null
+        "bid": 13.77,
+        "ask": 13.788
       },
       {
         "ticker": "AETH.SW",
         "currency": "CHF",
-        "price": 15.604,
-        "price_time": "2026-11-26T11:20:38Z",
-        "volume": 479,
+        "price": 15.434,
+        "price_time": "2026-11-30T08:03:06Z",
+        "volume": 8,
         "total_assets": 269604064,
         "yearly_fee_pct": null,
         "bid": null,
