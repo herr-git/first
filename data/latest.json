@@ -4,7 +4,7 @@
     "sample": false,
     "source": "CoinGecko free API (top tokens by 24-hour trading volume, re-ranked on every refresh).",
     "source_url": "https://www.coingecko.com/",
-    "last_updated": "2026-11-30T10:31:36Z",
+    "last_updated": "2026-11-30T23:39:03Z",
     "last_error": null,
     "rows": [
       {
@@ -12,117 +12,90 @@
         "name": "Tether",
         "symbol": "USDT",
         "stablecoin": true,
-        "price_usd": 0.999134,
-        "market_value_usd": 173547189322,
-        "volume_24h_usd": 36880066566
+        "price_usd": 0.998905,
+        "market_value_usd": 173507518028,
+        "volume_24h_usd": 46020491973
       },
       {
         "id": "bitcoin",
         "name": "Bitcoin",
         "symbol": "BTC",
         "stablecoin": false,
-        "price_usd": 59587,
-        "market_value_usd": 1198776172196,
-        "volume_24h_usd": 25584542128
+        "price_usd": 59679,
+        "market_value_usd": 1200613338871,
+        "volume_24h_usd": 30976782880
       },
       {
         "id": "usd-coin",
         "name": "USDC",
         "symbol": "USDC",
         "stablecoin": true,
-        "price_usd": 0.999565,
-        "market_value_usd": 69211438493,
-        "volume_24h_usd": 9149159011
+        "price_usd": 0.999415,
+        "market_value_usd": 69126134814,
+        "volume_24h_usd": 13341813538
       },
       {
         "id": "ethereum",
         "name": "Ethereum",
         "symbol": "ETH",
         "stablecoin": false,
-        "price_usd": 1660.95,
-        "market_value_usd": 203076845632,
-        "volume_24h_usd": 8953104645
+        "price_usd": 1666.67,
+        "market_value_usd": 203776843057,
+        "volume_24h_usd": 11257705795
       },
       {
         "id": "solana",
         "name": "Solana",
         "symbol": "SOL",
         "stablecoin": false,
-        "price_usd": 71.51,
-        "market_value_usd": 42374726789,
-        "volume_24h_usd": 2187691840
+        "price_usd": 72.64,
+        "market_value_usd": 43039528172,
+        "volume_24h_usd": 2167721227
       },
       {
         "id": "ripple",
         "name": "XRP",
         "symbol": "XRP",
         "stablecoin": false,
-        "price_usd": 0.940642,
-        "market_value_usd": 59746375354,
-        "volume_24h_usd": 1147033502
+        "price_usd": 0.943295,
+        "market_value_usd": 59914871959,
+        "volume_24h_usd": 1266525849
       },
       {
         "id": "hyperliquid",
         "name": "Hyperliquid",
         "symbol": "HYPE",
         "stablecoin": false,
-        "price_usd": 66.21,
-        "market_value_usd": 15734289283,
-        "volume_24h_usd": 1015712531
+        "price_usd": 67.76,
+        "market_value_usd": 16101985685,
+        "volume_24h_usd": 1237819509
       },
       {
         "id": "zcash",
         "name": "Zcash",
         "symbol": "ZEC",
         "stablecoin": false,
-        "price_usd": 760.26,
-        "market_value_usd": 12977102526,
-        "volume_24h_usd": 731428303
-      },
-      {
-        "id": "binancecoin",
-        "name": "BNB",
-        "symbol": "BNB",
-        "stablecoin": false,
-        "price_usd": 553.34,
-        "market_value_usd": 72770165406,
-        "volume_24h_usd": 616104240
+        "price_usd": 843.76,
+        "market_value_usd": 14403062659,
+        "volume_24h_usd": 964358833
       },
       {
         "id": "usd1-wlfi",
         "name": "USD1",
         "symbol": "USD1",
         "stablecoin": true,
-        "price_usd": 0.998735,
-        "market_value_usd": 2489135026,
-        "volume_24h_usd": 520468354
+        "price_usd": 0.998793,
+        "market_value_usd": 2446755823,
+        "volume_24h_usd": 733005918
       },
       {
-        "id": "evaa-protocol",
-        "name": "EVAA Protocol",
-        "symbol": "EVAA",
+        "id": "binancecoin",
+        "name": "BNB",
+        "symbol": "BNB",
         "stablecoin": false,
-        "price_usd": 9.8,
-        "market_value_usd": 64827779,
-        "volume_24h_usd": 426543272
-      },
-      {
-        "id": "dogecoin",
-        "name": "Dogecoin",
-        "symbol": "DOGE",
-        "stablecoin": false,
-        "price_usd": 0.058232,
-        "market_value_usd": 9139956836,
-        "volume_24h_usd": 388391856
-      },
-      {
-        "id": "near",
-        "name": "NEAR Protocol",
-        "symbol": "NEAR",
-        "stablecoin": false,
-        "price_usd": 3.01,
-        "market_value_usd": 3950378758,
-        "volume_24h_usd": 360663652
+        "price_usd": 554.6,
+        "market_value_usd": 72935112021,
+        "volume_24h_usd": 686929342
       },
       {
         "id": "global-dollar",
@@ -130,62 +103,89 @@
         "symbol": "USDG",
         "stablecoin": true,
         "price_usd": 1.0,
-        "market_value_usd": 2568955175,
-        "volume_24h_usd": 357398902
+        "market_value_usd": 2582034254,
+        "volume_24h_usd": 512760820
       },
       {
-        "id": "tron",
-        "name": "TRON",
-        "symbol": "TRX",
+        "id": "dogecoin",
+        "name": "Dogecoin",
+        "symbol": "DOGE",
         "stablecoin": false,
-        "price_usd": 0.297471,
-        "market_value_usd": 28279409553,
-        "volume_24h_usd": 322189126
+        "price_usd": 0.059378,
+        "market_value_usd": 9320272290,
+        "volume_24h_usd": 472318066
       },
       {
-        "id": "pepe",
-        "name": "Pepe",
-        "symbol": "PEPE",
+        "id": "near",
+        "name": "NEAR Protocol",
+        "symbol": "NEAR",
         "stablecoin": false,
-        "price_usd": 3.53e-06,
-        "market_value_usd": 1485418361,
-        "volume_24h_usd": 319522928
+        "price_usd": 3.11,
+        "market_value_usd": 4085826524,
+        "volume_24h_usd": 435277442
       },
       {
         "id": "united-stables",
         "name": "United Stables",
         "symbol": "U",
         "stablecoin": true,
-        "price_usd": 0.999251,
-        "market_value_usd": 1605441685,
-        "volume_24h_usd": 304053272
+        "price_usd": 0.998751,
+        "market_value_usd": 1604638840,
+        "volume_24h_usd": 401669294
+      },
+      {
+        "id": "evaa-protocol",
+        "name": "EVAA Protocol",
+        "symbol": "EVAA",
+        "stablecoin": false,
+        "price_usd": 14.51,
+        "market_value_usd": 96029007,
+        "volume_24h_usd": 341237032
+      },
+      {
+        "id": "tron",
+        "name": "TRON",
+        "symbol": "TRX",
+        "stablecoin": false,
+        "price_usd": 0.292928,
+        "market_value_usd": 27847586447,
+        "volume_24h_usd": 311051226
+      },
+      {
+        "id": "pepe",
+        "name": "Pepe",
+        "symbol": "PEPE",
+        "stablecoin": false,
+        "price_usd": 3.6e-06,
+        "market_value_usd": 1515613993,
+        "volume_24h_usd": 299632487
+      },
+      {
+        "id": "thorchain",
+        "name": "THORChain",
+        "symbol": "RUNE",
+        "stablecoin": false,
+        "price_usd": 0.574065,
+        "market_value_usd": 188875763,
+        "volume_24h_usd": 275512057
+      },
+      {
+        "id": "usds",
+        "name": "USDS",
+        "symbol": "USDS",
+        "stablecoin": true,
+        "price_usd": 0.999871,
+        "market_value_usd": 6207082334,
+        "volume_24h_usd": 269758308
       },
       {
         "id": "chainlink",
         "name": "Chainlink",
         "symbol": "LINK",
         "stablecoin": false,
-        "price_usd": 9.08,
-        "market_value_usd": 6964106344,
-        "volume_24h_usd": 227234548
-      },
-      {
-        "id": "sui",
-        "name": "Sui",
-        "symbol": "SUI",
-        "stablecoin": false,
-        "price_usd": 0.657051,
-        "market_value_usd": 2719564142,
-        "volume_24h_usd": 213354396
-      },
-      {
-        "id": "uniswap",
-        "name": "Uniswap",
-        "symbol": "UNI",
-        "stablecoin": false,
-        "price_usd": 4.67,
-        "market_value_usd": 2834567786,
-        "volume_24h_usd": 202944639
+        "price_usd": 9.26,
+        "market_value_usd": 7101298491,
+        "volume_24h_usd": 254863409
       }
     ]
   }
