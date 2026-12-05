@@ -4,43 +4,43 @@
     "sample": false,
     "source": "CoinGecko free API.",
     "source_url": "https://www.coingecko.com/",
-    "last_updated": "2026-12-04T21:57:44Z",
+    "last_updated": "2026-12-05T03:35:53Z",
     "last_error": null,
     "rows": [
       {
         "symbol": "BUIDL",
         "price_usd": 1.0,
-        "market_value_usd": 1569859001,
+        "market_value_usd": 1660326401,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-04T21:56:55.000Z"
+        "price_time": "2026-12-05T03:34:55.000Z"
       },
       {
         "symbol": "USYC",
         "price_usd": 1.15,
         "market_value_usd": 2233908087,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-04T21:56:55.000Z"
+        "price_time": "2026-12-05T03:34:55.000Z"
       },
       {
         "symbol": "USDY",
         "price_usd": 1.15,
-        "market_value_usd": 2373726167,
-        "volume_24h_usd": 9027559,
-        "price_time": "2026-12-04T21:56:55.000Z"
+        "market_value_usd": 2368095337,
+        "volume_24h_usd": 13295605,
+        "price_time": "2026-12-05T03:34:55.000Z"
       },
       {
         "symbol": "OUSG",
         "price_usd": 117.5,
         "market_value_usd": 318143413,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-04T21:56:55.000Z"
+        "price_time": "2026-12-05T03:34:55.000Z"
       },
       {
         "symbol": "USTB",
         "price_usd": 11.3,
-        "market_value_usd": 653591511,
+        "market_value_usd": 650249575,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-04T21:56:55.000Z"
+        "price_time": "2026-12-05T03:34:55.000Z"
       }
     ]
   },
@@ -48,7 +48,7 @@
     "sample": false,
     "source": "Yahoo Finance (unofficial access through the yfinance library).",
     "source_url": "https://finance.yahoo.com/",
-    "last_updated": "2026-12-04T21:57:47Z",
+    "last_updated": "2026-12-05T03:35:57Z",
     "last_error": null,
     "rows": [
       {
@@ -59,8 +59,8 @@
         "volume": 14026,
         "total_assets": 618385984,
         "yearly_fee_pct": null,
-        "bid": 14.244,
-        "ask": 14.268
+        "bid": null,
+        "ask": null
       },
       {
         "ticker": "BITC.SW",
@@ -70,15 +70,15 @@
         "volume": 5134,
         "total_assets": 1655880064,
         "yearly_fee_pct": 0.98,
-        "bid": 41.75,
-        "ask": 41.81
+        "bid": null,
+        "ask": null
       },
       {
         "ticker": "BTCE.DE",
         "currency": "EUR",
         "price": 41.02,
         "price_time": "2026-12-04T16:35:48Z",
-        "volume": 96024,
+        "volume": 96174,
         "total_assets": null,
         "yearly_fee_pct": null,
         "bid": 41.008,
@@ -111,11 +111,11 @@
         "currency": "CHF",
         "price": 14.532,
         "price_time": "2026-12-04T10:06:27Z",
-        "volume": 28439,
+        "volume": 28000,
         "total_assets": 269604064,
         "yearly_fee_pct": null,
-        "bid": 14.632,
-        "ask": 14.64
+        "bid": null,
+        "ask": null
       }
     ]
   }
