@@ -2,7 +2,7 @@
   "sample": false,
   "source": "Yahoo Finance (unofficial access through the yfinance library).",
   "source_url": "https://finance.yahoo.com/",
-  "last_updated": "2026-12-04T21:27:07Z",
+  "last_updated": "2026-12-05T03:01:33Z",
   "market_status": "closed",
   "last_error": null,
   "partial_problems": [],
@@ -11,7 +11,7 @@
       "ticker": "IBIT",
       "price_usd": 27.55,
       "price_time": "2026-12-04T21:00:00Z",
-      "volume": 147632155,
+      "volume": 149281328,
       "total_assets_usd": 42875412480,
       "yearly_fee_pct": 0.25,
       "bid": null,
@@ -21,27 +21,27 @@
       "ticker": "FBTC",
       "price_usd": 42.34,
       "price_time": "2026-12-04T21:00:00Z",
-      "volume": 14053682,
+      "volume": 14155762,
       "total_assets_usd": 9806345216,
       "yearly_fee_pct": 0.25,
-      "bid": 42.31,
-      "ask": 42.33
+      "bid": null,
+      "ask": null
     },
     {
       "ticker": "GBTC",
       "price_usd": 37.52,
       "price_time": "2026-12-04T21:00:00Z",
-      "volume": 5633945,
+      "volume": 5696270,
       "total_assets_usd": 7020596224,
       "yearly_fee_pct": 1.5,
-      "bid": 37.56,
-      "ask": 37.57
+      "bid": null,
+      "ask": null
     },
     {
       "ticker": "ETHA",
       "price_usd": 34.71,
       "price_time": "2026-12-04T21:00:00Z",
-      "volume": 13827690,
+      "volume": 14188848,
       "total_assets_usd": 4068712448,
       "yearly_fee_pct": 0.25,
       "bid": null,
@@ -51,7 +51,7 @@
       "ticker": "ETHE",
       "price_usd": 12.26,
       "price_time": "2026-12-04T21:00:00Z",
-      "volume": 3872360,
+      "volume": 3884328,
       "total_assets_usd": 1088266752,
       "yearly_fee_pct": 2.5,
       "bid": 12.27,
@@ -61,11 +61,11 @@
       "ticker": "ZCSH",
       "price_usd": 25.88,
       "price_time": "2026-12-04T21:00:00Z",
-      "volume": 2569760,
+      "volume": 2617146,
       "total_assets_usd": 412060480,
       "yearly_fee_pct": 2.5,
-      "bid": 25.8,
-      "ask": 25.98
+      "bid": null,
+      "ask": null
     }
   ]
 }
