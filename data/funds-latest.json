@@ -2,16 +2,16 @@
   "sample": false,
   "source": "Yahoo Finance (unofficial access through the yfinance library).",
   "source_url": "https://finance.yahoo.com/",
-  "last_updated": "2026-12-09T00:00:03Z",
+  "last_updated": "2026-12-10T04:02:10Z",
   "market_status": "closed",
   "last_error": null,
   "partial_problems": [],
   "rows": [
     {
       "ticker": "IBIT",
-      "price_usd": 26.85,
-      "price_time": "2026-12-08T21:00:00Z",
-      "volume": 95864414,
+      "price_usd": 28.37,
+      "price_time": "2026-12-09T21:00:00Z",
+      "volume": 121410291,
       "total_assets_usd": 42875412480,
       "yearly_fee_pct": 0.25,
       "bid": null,
@@ -19,29 +19,29 @@
     },
     {
       "ticker": "FBTC",
-      "price_usd": 41.26,
-      "price_time": "2026-12-08T21:00:00Z",
-      "volume": 13226063,
+      "price_usd": 43.58,
+      "price_time": "2026-12-09T21:00:00Z",
+      "volume": 15554518,
       "total_assets_usd": 9806345216,
       "yearly_fee_pct": 0.25,
-      "bid": 41.26,
-      "ask": 41.42
+      "bid": null,
+      "ask": null
     },
     {
       "ticker": "GBTC",
-      "price_usd": 36.56,
-      "price_time": "2026-12-08T21:00:00Z",
-      "volume": 6616745,
+      "price_usd": 38.64,
+      "price_time": "2026-12-09T21:00:00Z",
+      "volume": 6258539,
       "total_assets_usd": 7020596224,
       "yearly_fee_pct": 1.5,
-      "bid": 36.56,
-      "ask": 36.58
+      "bid": null,
+      "ask": null
     },
     {
       "ticker": "ETHA",
-      "price_usd": 32.41,
-      "price_time": "2026-12-08T21:00:01Z",
-      "volume": 8621324,
+      "price_usd": 34.0,
+      "price_time": "2026-12-09T21:00:01Z",
+      "volume": 14484970,
       "total_assets_usd": 4068712448,
       "yearly_fee_pct": 0.25,
       "bid": null,
@@ -49,23 +49,23 @@
     },
     {
       "ticker": "ETHE",
-      "price_usd": 11.46,
-      "price_time": "2026-12-08T21:00:00Z",
-      "volume": 2688675,
+      "price_usd": 12.02,
+      "price_time": "2026-12-09T21:00:00Z",
+      "volume": 3712931,
       "total_assets_usd": 1088266752,
       "yearly_fee_pct": 2.5,
-      "bid": 11.47,
-      "ask": 11.48
+      "bid": null,
+      "ask": null
     },
     {
       "ticker": "ZCSH",
-      "price_usd": 20.09,
-      "price_time": "2026-12-08T21:00:00Z",
-      "volume": 702064,
+      "price_usd": 19.92,
+      "price_time": "2026-12-09T21:00:00Z",
+      "volume": 760647,
       "total_assets_usd": 412060480,
       "yearly_fee_pct": 2.5,
-      "bid": 20.01,
-      "ask": 20.14
+      "bid": null,
+      "ask": null
     }
   ]
 }
