@@ -4,43 +4,43 @@
     "sample": false,
     "source": "CoinGecko free API.",
     "source_url": "https://www.coingecko.com/",
-    "last_updated": "2026-12-17T14:29:00Z",
+    "last_updated": "2026-12-17T19:16:13Z",
     "last_error": null,
     "rows": [
       {
         "symbol": "BUIDL",
         "price_usd": 1.0,
-        "market_value_usd": 2316483867,
+        "market_value_usd": 2316736191,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-17T14:27:47.000Z"
+        "price_time": "2026-12-17T19:15:48.000Z"
       },
       {
         "symbol": "USYC",
         "price_usd": 1.15,
-        "market_value_usd": 2521497267,
+        "market_value_usd": 2521525752,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-17T14:27:47.000Z"
+        "price_time": "2026-12-17T19:15:48.000Z"
       },
       {
         "symbol": "USDY",
         "price_usd": 1.16,
-        "market_value_usd": 2379469098,
-        "volume_24h_usd": 4456896,
-        "price_time": "2026-12-17T14:27:47.000Z"
+        "market_value_usd": 2381273265,
+        "volume_24h_usd": 3270211,
+        "price_time": "2026-12-17T19:15:48.000Z"
       },
       {
         "symbol": "OUSG",
         "price_usd": 117.65,
         "market_value_usd": 297753035,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-17T14:27:47.000Z"
+        "price_time": "2026-12-17T19:15:48.000Z"
       },
       {
         "symbol": "USTB",
         "price_usd": 11.32,
-        "market_value_usd": 766424966,
+        "market_value_usd": 768159232,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-17T14:27:47.000Z"
+        "price_time": "2026-12-17T19:15:48.000Z"
       }
     ]
   },
@@ -48,7 +48,7 @@
     "sample": false,
     "source": "Yahoo Finance (unofficial access through the yfinance library).",
     "source_url": "https://finance.yahoo.com/",
-    "last_updated": "2026-12-17T14:29:02Z",
+    "last_updated": "2026-12-17T19:16:16Z",
     "last_error": null,
     "rows": [
       {
@@ -59,8 +59,8 @@
         "volume": 9817,
         "total_assets": 476866624,
         "yearly_fee_pct": null,
-        "bid": 12.942,
-        "ask": 12.96
+        "bid": 12.972,
+        "ask": 12.992
       },
       {
         "ticker": "BITC.SW",
@@ -70,48 +70,48 @@
         "volume": 7047,
         "total_assets": 1293520256,
         "yearly_fee_pct": 0.15,
-        "bid": 37.97,
-        "ask": 38.005
+        "bid": 38.04,
+        "ask": 38.085
       },
       {
         "ticker": "BTCE.DE",
         "currency": "EUR",
-        "price": 37.186,
-        "price_time": "2026-12-17T14:07:32Z",
-        "volume": 24624,
+        "price": 37.3,
+        "price_time": "2026-12-17T16:36:05Z",
+        "volume": 48080,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": 37.162,
-        "ask": 37.184
+        "bid": 37.286,
+        "ask": 37.314
       },
       {
         "ticker": "VBTC.DE",
         "currency": "EUR",
-        "price": 22.254,
-        "price_time": "2026-12-17T14:10:59Z",
-        "volume": 55206,
+        "price": 22.338,
+        "price_time": "2026-12-17T16:35:54Z",
+        "volume": 96557,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": 22.238,
-        "ask": 22.25
+        "bid": 22.284,
+        "ask": 22.344
       },
       {
         "ticker": "ZETH.DE",
         "currency": "EUR",
-        "price": 12.367,
-        "price_time": "2026-12-17T13:55:33Z",
-        "volume": 3429,
+        "price": 12.546,
+        "price_time": "2026-12-17T16:35:57Z",
+        "volume": 6366,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": 12.385,
-        "ask": 12.403
+        "bid": 12.541,
+        "ask": 12.551
       },
       {
         "ticker": "AETH.SW",
         "currency": "CHF",
-        "price": 13.464,
-        "price_time": "2026-12-17T09:25:25Z",
-        "volume": 60,
+        "price": 14.046,
+        "price_time": "2026-12-17T15:58:55Z",
+        "volume": 570,
         "total_assets": 195260192,
         "yearly_fee_pct": null,
         "bid": null,
