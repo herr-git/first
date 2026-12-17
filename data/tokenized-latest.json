@@ -4,7 +4,7 @@
     "sample": false,
     "source": "CoinGecko free API.",
     "source_url": "https://www.coingecko.com/",
-    "last_updated": "2026-12-17T00:53:39Z",
+    "last_updated": "2026-12-17T07:09:59Z",
     "last_error": null,
     "rows": [
       {
@@ -12,35 +12,35 @@
         "price_usd": 1.0,
         "market_value_usd": 2316483867,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-17T00:52:54.000Z"
+        "price_time": "2026-12-17T07:08:57.000Z"
       },
       {
         "symbol": "USYC",
         "price_usd": 1.15,
         "market_value_usd": 2521359264,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-17T00:52:54.000Z"
+        "price_time": "2026-12-17T07:08:57.000Z"
       },
       {
         "symbol": "USDY",
         "price_usd": 1.16,
-        "market_value_usd": 2382148842,
-        "volume_24h_usd": 3560672,
-        "price_time": "2026-12-17T00:52:54.000Z"
+        "market_value_usd": 2382711034,
+        "volume_24h_usd": 3504878,
+        "price_time": "2026-12-17T07:08:57.000Z"
       },
       {
         "symbol": "OUSG",
         "price_usd": 117.65,
         "market_value_usd": 297753035,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-17T00:52:54.000Z"
+        "price_time": "2026-12-17T07:08:57.000Z"
       },
       {
         "symbol": "USTB",
         "price_usd": 11.32,
-        "market_value_usd": 773329767,
+        "market_value_usd": 770421004,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-17T00:52:54.000Z"
+        "price_time": "2026-12-17T07:08:57.000Z"
       }
     ]
   },
@@ -48,7 +48,7 @@
     "sample": false,
     "source": "Yahoo Finance (unofficial access through the yfinance library).",
     "source_url": "https://finance.yahoo.com/",
-    "last_updated": "2026-12-17T00:53:41Z",
+    "last_updated": "2026-12-17T07:10:02Z",
     "last_error": null,
     "rows": [
       {
@@ -56,7 +56,7 @@
         "currency": "CHF",
         "price": 12.2,
         "price_time": "2026-12-16T16:15:29Z",
-        "volume": 5534,
+        "volume": 5614,
         "total_assets": 476866624,
         "yearly_fee_pct": null,
         "bid": 12.196,
@@ -67,7 +67,7 @@
         "currency": "CHF",
         "price": 35.83,
         "price_time": "2026-12-16T16:26:05Z",
-        "volume": 1773,
+        "volume": 1273,
         "total_assets": 1293520256,
         "yearly_fee_pct": 0.15,
         "bid": 35.755,
@@ -111,7 +111,7 @@
         "currency": "CHF",
         "price": 12.7,
         "price_time": "2026-12-16T15:25:01Z",
-        "volume": 5300,
+        "volume": 5150,
         "total_assets": 195260192,
         "yearly_fee_pct": null,
         "bid": null,
