@@ -1,2 +1,3 @@
 2026-11-17T19:55:44Z exchange_traded refresh FAILED: Could not get data from Yahoo [no prices returned]. Kept the last good data.
 2026-11-26T11:07:46Z exchange_traded refresh FAILED: Could not get data from Yahoo [no prices returned]. Kept the last good data.
+2026-12-18T08:30:58Z tokenized refresh FAILED: CoinGecko's free request limit was reached [HTTP 429]. Kept the last good data.

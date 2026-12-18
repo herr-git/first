@@ -5,7 +5,10 @@
     "source": "CoinGecko free API.",
     "source_url": "https://www.coingecko.com/",
     "last_updated": "2026-12-18T02:09:55Z",
-    "last_error": null,
+    "last_error": {
+      "time": "2026-12-18T08:30:58Z",
+      "message": "CoinGecko's free request limit was reached"
+    },
     "rows": [
       {
         "symbol": "BUIDL",
@@ -48,19 +51,19 @@
     "sample": false,
     "source": "Yahoo Finance (unofficial access through the yfinance library).",
     "source_url": "https://finance.yahoo.com/",
-    "last_updated": "2026-12-18T02:09:57Z",
+    "last_updated": "2026-12-18T08:31:00Z",
     "last_error": null,
     "rows": [
       {
         "ticker": "ABTC.SW",
         "currency": "CHF",
-        "price": 12.968,
-        "price_time": "2026-12-17T12:58:41Z",
-        "volume": 5438,
+        "price": 12.766,
+        "price_time": "2026-12-18T08:02:02Z",
+        "volume": 24,
         "total_assets": 476866624,
         "yearly_fee_pct": null,
-        "bid": 12.972,
-        "ask": 12.992
+        "bid": 12.702,
+        "ask": 12.718
       },
       {
         "ticker": "BITC.SW",
@@ -70,52 +73,52 @@
         "volume": 4060,
         "total_assets": 1293520256,
         "yearly_fee_pct": 0.15,
-        "bid": 38.04,
-        "ask": 38.085
+        "bid": null,
+        "ask": null
       },
       {
         "ticker": "BTCE.DE",
         "currency": "EUR",
-        "price": 37.3,
-        "price_time": "2026-12-17T16:36:05Z",
-        "volume": 48080,
+        "price": 36.596,
+        "price_time": "2026-12-18T08:13:53Z",
+        "volume": 326,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": 37.286,
-        "ask": 37.314
+        "bid": 36.52,
+        "ask": 36.598
       },
       {
         "ticker": "VBTC.DE",
         "currency": "EUR",
-        "price": 22.338,
-        "price_time": "2026-12-17T16:35:54Z",
-        "volume": 96557,
+        "price": 21.888,
+        "price_time": "2026-12-18T08:15:30Z",
+        "volume": 4599,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": 22.284,
-        "ask": 22.344
+        "bid": 21.884,
+        "ask": 21.884
       },
       {
         "ticker": "ZETH.DE",
         "currency": "EUR",
-        "price": 12.546,
-        "price_time": "2026-12-17T16:35:57Z",
-        "volume": 6366,
+        "price": 12.245,
+        "price_time": "2026-12-18T08:05:11Z",
+        "volume": 100,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": 12.541,
-        "ask": 12.551
+        "bid": 12.209,
+        "ask": 12.219
       },
       {
         "ticker": "AETH.SW",
         "currency": "CHF",
-        "price": 14.046,
-        "price_time": "2026-12-17T15:58:55Z",
-        "volume": 300,
+        "price": 13.696,
+        "price_time": "2026-12-18T08:01:56Z",
+        "volume": 6,
         "total_assets": 195260192,
         "yearly_fee_pct": null,
-        "bid": null,
-        "ask": null
+        "bid": 13.634,
+        "ask": 13.648
       }
     ]
   }
