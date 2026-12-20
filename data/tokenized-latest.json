@@ -4,7 +4,7 @@
     "sample": false,
     "source": "CoinGecko free API.",
     "source_url": "https://www.coingecko.com/",
-    "last_updated": "2026-12-20T19:58:48Z",
+    "last_updated": "2026-12-20T23:26:51Z",
     "last_error": null,
     "rows": [
       {
@@ -12,35 +12,35 @@
         "price_usd": 1.0,
         "market_value_usd": 2380888062,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-20T19:57:53.000Z"
+        "price_time": "2026-12-20T23:25:57.000Z"
       },
       {
         "symbol": "USYC",
         "price_usd": 1.15,
         "market_value_usd": 2522393259,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-20T19:57:53.000Z"
+        "price_time": "2026-12-20T23:25:57.000Z"
       },
       {
         "symbol": "USDY",
         "price_usd": 1.16,
-        "market_value_usd": 2379956737,
-        "volume_24h_usd": 903900,
-        "price_time": "2026-12-20T19:57:53.000Z"
+        "market_value_usd": 2378569186,
+        "volume_24h_usd": 2138289,
+        "price_time": "2026-12-20T23:25:57.000Z"
       },
       {
         "symbol": "OUSG",
         "price_usd": 117.67,
         "market_value_usd": 297712132,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-20T19:57:53.000Z"
+        "price_time": "2026-12-20T23:25:57.000Z"
       },
       {
         "symbol": "USTB",
         "price_usd": 11.32,
-        "market_value_usd": 760134791,
+        "market_value_usd": 760933434,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-20T19:57:53.000Z"
+        "price_time": "2026-12-20T23:25:57.000Z"
       }
     ]
   },
@@ -48,7 +48,7 @@
     "sample": false,
     "source": "Yahoo Finance (unofficial access through the yfinance library).",
     "source_url": "https://finance.yahoo.com/",
-    "last_updated": "2026-12-20T19:58:51Z",
+    "last_updated": "2026-12-20T23:26:53Z",
     "last_error": null,
     "rows": [
       {
@@ -81,8 +81,8 @@
         "volume": 46361,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": 37.272,
-        "ask": 37.352
+        "bid": null,
+        "ask": null
       },
       {
         "ticker": "VBTC.DE",
@@ -92,8 +92,8 @@
         "volume": 86282,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": 22.326,
-        "ask": 22.34
+        "bid": null,
+        "ask": null
       },
       {
         "ticker": "ZETH.DE",
@@ -103,8 +103,8 @@
         "volume": 11745,
         "total_assets": null,
         "yearly_fee_pct": null,
-        "bid": 12.792,
-        "ask": 12.804
+        "bid": null,
+        "ask": null
       },
       {
         "ticker": "AETH.SW",
