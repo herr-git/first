@@ -2,7 +2,7 @@
   "sample": false,
   "source": "Yahoo Finance (unofficial access through the yfinance library).",
   "source_url": "https://finance.yahoo.com/",
-  "last_updated": "2026-12-21T21:38:04Z",
+  "last_updated": "2026-12-22T02:54:03Z",
   "market_status": "closed",
   "last_error": null,
   "partial_problems": [],
@@ -11,7 +11,7 @@
       "ticker": "IBIT",
       "price_usd": 25.27,
       "price_time": "2026-12-21T21:00:01Z",
-      "volume": 60405497,
+      "volume": 60582044,
       "total_assets_usd": 42875412480,
       "yearly_fee_pct": 0.25,
       "bid": null,
@@ -21,27 +21,27 @@
       "ticker": "FBTC",
       "price_usd": 38.82,
       "price_time": "2026-12-21T21:00:00Z",
-      "volume": 8330332,
+      "volume": 8354673,
       "total_assets_usd": 9806345216,
       "yearly_fee_pct": 0.25,
-      "bid": 38.81,
-      "ask": 38.82
+      "bid": null,
+      "ask": null
     },
     {
       "ticker": "GBTC",
       "price_usd": 34.4,
       "price_time": "2026-12-21T21:00:00Z",
-      "volume": 3329563,
+      "volume": 3332682,
       "total_assets_usd": 7020596224,
       "yearly_fee_pct": 1.5,
-      "bid": 34.34,
-      "ask": 34.37
+      "bid": null,
+      "ask": null
     },
     {
       "ticker": "ETHA",
       "price_usd": 33.22,
       "price_time": "2026-12-21T21:00:00Z",
-      "volume": 7355960,
+      "volume": 7366753,
       "total_assets_usd": 4068712448,
       "yearly_fee_pct": 0.25,
       "bid": null,
@@ -51,21 +51,21 @@
       "ticker": "ETHE",
       "price_usd": 11.75,
       "price_time": "2026-12-21T21:00:00Z",
-      "volume": 2628361,
+      "volume": 2635862,
       "total_assets_usd": 1088266752,
       "yearly_fee_pct": 2.5,
-      "bid": 11.69,
-      "ask": 11.7
+      "bid": null,
+      "ask": null
     },
     {
       "ticker": "ZCSH",
       "price_usd": 16.42,
       "price_time": "2026-12-21T21:00:00Z",
-      "volume": 814938,
+      "volume": 818216,
       "total_assets_usd": 412060480,
       "yearly_fee_pct": 2.5,
-      "bid": 16.38,
-      "ask": 16.43
+      "bid": null,
+      "ask": null
     }
   ]
 }
