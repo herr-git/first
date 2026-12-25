@@ -1,47 +1,3 @@
-  missing: token:bitcoin-cash: 21 missing day(s), first 2026-11-08, last 2026-11-28
-  missing: token:boomer-3: 182 missing day(s), first 2026-05-31, last 2026-11-28
-  missing: token:cardano: 2 missing day(s), first 2026-11-27, last 2026-11-28
-  missing: token:celestia: 43 missing day(s), first 2026-10-17, last 2026-11-28
-  missing: token:dai: 40 missing day(s), first 2026-10-20, last 2026-11-28
-  missing: token:doppler-finance: 170 missing day(s), first 2026-05-31, last 2026-11-28
-  missing: token:ethena: 6 missing day(s), first 2026-11-23, last 2026-11-28
-  missing: token:figure-heloc: 17 missing day(s), first 2026-06-14, last 2026-11-28
-  missing: token:irys: 35 missing day(s), first 2026-10-25, last 2026-11-28
-  missing: token:kaia: 50 missing day(s), first 2026-10-10, last 2026-11-28
-  missing: token:litecoin: 31 missing day(s), first 2026-10-29, last 2026-11-28
-  missing: token:magic: 50 missing day(s), first 2026-10-10, last 2026-11-28
-  missing: token:momentum-3: 11 missing day(s), first 2026-11-18, last 2026-11-28
-  missing: token:moonbirds: 36 missing day(s), first 2026-10-24, last 2026-11-28
-  missing: token:official-trump: 24 missing day(s), first 2026-11-05, last 2026-11-28
-  missing: token:pha: 11 missing day(s), first 2026-11-18, last 2026-11-28
-  missing: token:pieverse: 6 missing day(s), first 2026-11-23, last 2026-11-28
-  missing: token:polygold: 62 missing day(s), first 2026-05-31, last 2026-11-28
-  missing: token:pump-fun: 52 missing day(s), first 2026-10-08, last 2026-11-28
-  missing: token:quack-ai: 33 missing day(s), first 2026-10-27, last 2026-11-28
-  missing: token:sleepless-ai: 35 missing day(s), first 2026-10-25, last 2026-11-28
-  missing: token:spacex-backpack-securities: 38 missing day(s), first 2026-05-31, last 2026-11-28
-  missing: token:spdr-s-p-500-etf-trust-robinhood-tokenized-stock: 92 missing day(s), first 2026-05-31, last 2026-11-28
-  missing: token:starknet: 44 missing day(s), first 2026-10-16, last 2026-11-28
-  missing: token:tether-gold: 9 missing day(s), first 2026-11-20, last 2026-11-28
-  missing: token:thorchain: 1 missing day(s), first 2026-11-28, last 2026-11-28
-  missing: token:uniswap: 1 missing day(s), first 2026-11-28, last 2026-11-28
-  missing: token:usds: 1 missing day(s), first 2026-11-28, last 2026-11-28
-  missing: token:whitebit: 18 missing day(s), first 2026-11-11, last 2026-11-28
-  missing: token:worldcoin-wld: 35 missing day(s), first 2026-10-25, last 2026-11-28
-  missing: token:wormhole: 48 missing day(s), first 2026-10-12, last 2026-11-28
-2026-11-30T19:29:52Z history refresh: 63 assets, 0 fetch problem(s), 37 asset(s) with missing days.
-  missing: token:aave: 29 missing day(s), first 2026-11-01, last 2026-11-29
-  missing: token:akedo: 16 missing day(s), first 2026-11-14, last 2026-11-29
-  missing: token:aster-2: 14 missing day(s), first 2026-11-16, last 2026-11-29
-  missing: token:avalanche-2: 18 missing day(s), first 2026-11-12, last 2026-11-29
-  missing: token:axis-robotics: 162 missing day(s), first 2026-06-01, last 2026-11-29
-  missing: token:bitcoin-cash: 22 missing day(s), first 2026-11-08, last 2026-11-29
-  missing: token:boomer-3: 182 missing day(s), first 2026-06-01, last 2026-11-29
-  missing: token:cardano: 3 missing day(s), first 2026-11-27, last 2026-11-29
-  missing: token:celestia: 44 missing day(s), first 2026-10-17, last 2026-11-29
-  missing: token:dai: 41 missing day(s), first 2026-10-20, last 2026-11-29
-  missing: token:doppler-finance: 170 missing day(s), first 2026-06-01, last 2026-11-29
-  missing: token:ethena: 7 missing day(s), first 2026-11-23, last 2026-11-29
   missing: token:figure-heloc: 18 missing day(s), first 2026-06-14, last 2026-11-29
   missing: token:irys: 36 missing day(s), first 2026-10-25, last 2026-11-29
   missing: token:kaia: 51 missing day(s), first 2026-10-10, last 2026-11-29
@@ -998,3 +954,47 @@
   missing: token:world-liberty-financial: 25 missing day(s), first 2026-11-29, last 2026-12-23
   missing: token:worldcoin-wld: 5 missing day(s), first 2026-12-19, last 2026-12-23
   missing: token:wormhole: 73 missing day(s), first 2026-10-12, last 2026-12-23
+2026-12-25T14:02:40Z history refresh: 69 assets, 0 fetch problem(s), 43 asset(s) with missing days.
+  missing: token:aave: 54 missing day(s), first 2026-11-01, last 2026-12-24
+  missing: token:akedo: 41 missing day(s), first 2026-11-14, last 2026-12-24
+  missing: token:aster-2: 39 missing day(s), first 2026-11-16, last 2026-12-24
+  missing: token:atlantis-coin-2: 20 missing day(s), first 2026-08-30, last 2026-12-24
+  missing: token:avalanche-2: 43 missing day(s), first 2026-11-12, last 2026-12-24
+  missing: token:axis-robotics: 162 missing day(s), first 2026-06-26, last 2026-12-24
+  missing: token:bitcoin-cash: 47 missing day(s), first 2026-11-08, last 2026-12-24
+  missing: token:boomer-3: 182 missing day(s), first 2026-06-26, last 2026-12-24
+  missing: token:celestia: 69 missing day(s), first 2026-10-17, last 2026-12-24
+  missing: token:chainlink: 13 missing day(s), first 2026-12-12, last 2026-12-24
+  missing: token:dai: 66 missing day(s), first 2026-10-20, last 2026-12-24
+  missing: token:doppler-finance: 170 missing day(s), first 2026-06-26, last 2026-12-24
+  missing: token:evaa-protocol: 25 missing day(s), first 2026-11-30, last 2026-12-24
+  missing: token:figure-heloc: 12 missing day(s), first 2026-07-05, last 2026-12-24
+  missing: token:gala: 6 missing day(s), first 2026-12-19, last 2026-12-24
+  missing: token:home: 3 missing day(s), first 2026-12-22, last 2026-12-24
+  missing: token:irys: 61 missing day(s), first 2026-10-25, last 2026-12-24
+  missing: token:kaia: 76 missing day(s), first 2026-10-10, last 2026-12-24
+  missing: token:litecoin: 5 missing day(s), first 2026-12-20, last 2026-12-24
+  missing: token:magic: 76 missing day(s), first 2026-10-10, last 2026-12-24
+  missing: token:momentum-3: 37 missing day(s), first 2026-11-18, last 2026-12-24
+  missing: token:moonbirds: 62 missing day(s), first 2026-10-24, last 2026-12-24
+  missing: token:official-trump: 22 missing day(s), first 2026-12-03, last 2026-12-24
+  missing: token:ondo-finance: 3 missing day(s), first 2026-12-22, last 2026-12-24
+  missing: token:openeden: 12 missing day(s), first 2026-12-13, last 2026-12-24
+  missing: token:pepe: 2 missing day(s), first 2026-12-23, last 2026-12-24
+  missing: token:pha: 37 missing day(s), first 2026-11-18, last 2026-12-24
+  missing: token:pieverse: 32 missing day(s), first 2026-11-23, last 2026-12-24
+  missing: token:polygold: 82 missing day(s), first 2026-06-28, last 2026-12-24
+  missing: token:pump-fun: 78 missing day(s), first 2026-10-08, last 2026-12-24
+  missing: token:quack-ai: 59 missing day(s), first 2026-10-27, last 2026-12-24
+  missing: token:saturn: 181 missing day(s), first 2026-06-26, last 2026-12-24
+  missing: token:sleepless-ai: 61 missing day(s), first 2026-10-25, last 2026-12-24
+  missing: token:spacex-backpack-securities: 52 missing day(s), first 2026-11-03, last 2026-12-24
+  missing: token:spdr-s-p-500-etf-trust-robinhood-tokenized-stock: 92 missing day(s), first 2026-06-26, last 2026-12-24
+  missing: token:tether-gold: 16 missing day(s), first 2026-12-09, last 2026-12-24
+  missing: token:thorchain: 9 missing day(s), first 2026-12-16, last 2026-12-24
+  missing: token:uniswap: 4 missing day(s), first 2026-12-21, last 2026-12-24
+  missing: token:usds: 3 missing day(s), first 2026-12-22, last 2026-12-24
+  missing: token:whitebit: 18 missing day(s), first 2026-12-07, last 2026-12-24
+  missing: token:world-liberty-financial: 26 missing day(s), first 2026-11-29, last 2026-12-24
+  missing: token:worldcoin-wld: 6 missing day(s), first 2026-12-19, last 2026-12-24
+  missing: token:wormhole: 74 missing day(s), first 2026-10-12, last 2026-12-24
