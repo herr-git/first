@@ -2,7 +2,7 @@
   "sample": false,
   "source": "Yahoo Finance (unofficial access through the yfinance library).",
   "source_url": "https://finance.yahoo.com/",
-  "last_updated": "2026-12-25T19:15:58Z",
+  "last_updated": "2026-12-25T23:28:06Z",
   "market_status": "closed",
   "last_error": null,
   "partial_problems": [],
