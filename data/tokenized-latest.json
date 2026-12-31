@@ -4,7 +4,7 @@
     "sample": false,
     "source": "CoinGecko free API.",
     "source_url": "https://www.coingecko.com/",
-    "last_updated": "2026-12-30T23:31:03Z",
+    "last_updated": "2026-12-31T03:51:38Z",
     "last_error": null,
     "rows": [
       {
@@ -12,35 +12,35 @@
         "price_usd": 1.0,
         "market_value_usd": 2637559262,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-30T23:30:57.000Z"
+        "price_time": "2026-12-31T03:50:45.000Z"
       },
       {
         "symbol": "USYC",
         "price_usd": 1.15,
         "market_value_usd": 2525280179,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-30T23:30:57.000Z"
+        "price_time": "2026-12-31T03:50:45.000Z"
       },
       {
         "symbol": "USDY",
         "price_usd": 1.16,
-        "market_value_usd": 2371779833,
-        "volume_24h_usd": 8087473,
-        "price_time": "2026-12-30T23:30:57.000Z"
+        "market_value_usd": 2372869720,
+        "volume_24h_usd": 4724884,
+        "price_time": "2026-12-31T03:50:45.000Z"
       },
       {
         "symbol": "OUSG",
         "price_usd": 117.82,
         "market_value_usd": 281001797,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-30T23:30:57.000Z"
+        "price_time": "2026-12-31T03:50:45.000Z"
       },
       {
         "symbol": "USTB",
         "price_usd": 11.33,
-        "market_value_usd": 728479574,
+        "market_value_usd": 729415065,
         "volume_24h_usd": 0.0,
-        "price_time": "2026-12-30T23:30:57.000Z"
+        "price_time": "2026-12-31T03:50:45.000Z"
       }
     ]
   },
@@ -48,7 +48,7 @@
     "sample": false,
     "source": "Yahoo Finance (unofficial access through the yfinance library).",
     "source_url": "https://finance.yahoo.com/",
-    "last_updated": "2026-12-30T23:31:05Z",
+    "last_updated": "2026-12-31T03:51:40Z",
     "last_error": null,
     "rows": [
       {
